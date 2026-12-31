@@ -1,0 +1,14 @@
+{
+  "name": "ss-sukumar-online-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SS SUKUMAR Online Application Portal on Cloudflare Workers",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "check": "wrangler types"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
